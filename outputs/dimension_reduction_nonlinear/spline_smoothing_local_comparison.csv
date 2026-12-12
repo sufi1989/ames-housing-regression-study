@@ -1,0 +1,6 @@
+model,effective_basis_columns,validation_rmse
+spline_4_knots,6.0,60325.784312529635
+spline_7_knots,9.0,87498.62665505492
+local_linear_bandwidth_100,,60587.48472161589
+local_linear_bandwidth_250,,59143.064503183945
+local_linear_bandwidth_500,,60031.688880283305

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local MLflow tracking and artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Local/raw dataset file excluded from the public repository
+data/*.csv
+
+# Local reports and temporary files
+*.tmp
+*.temp
+*.log

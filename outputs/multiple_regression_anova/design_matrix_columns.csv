@@ -1,0 +1,67 @@
+design_matrix_column
+intercept
+Gr Liv Area
+Year Built
+Total Bsmt SF
+Garage Cars
+Garage Area
+Overall Qual_2
+Overall Qual_3
+Overall Qual_4
+Overall Qual_5
+Overall Qual_6
+Overall Qual_7
+Overall Qual_8
+Overall Qual_9
+Overall Qual_10
+Overall Cond_2
+Overall Cond_3
+Overall Cond_4
+Overall Cond_5
+Overall Cond_6
+Overall Cond_7
+Overall Cond_8
+Overall Cond_9
+Neighborhood_Blueste
+Neighborhood_BrDale
+Neighborhood_BrkSide
+Neighborhood_ClearCr
+Neighborhood_CollgCr
+Neighborhood_Crawfor
+Neighborhood_Edwards
+Neighborhood_Gilbert
+Neighborhood_Greens
+Neighborhood_GrnHill
+Neighborhood_IDOTRR
+Neighborhood_Landmrk
+Neighborhood_MeadowV
+Neighborhood_Mitchel
+Neighborhood_NAmes
+Neighborhood_NPkVill
+Neighborhood_NWAmes
+Neighborhood_NoRidge
+Neighborhood_NridgHt
+Neighborhood_OldTown
+Neighborhood_SWISU
+Neighborhood_Sawyer
+Neighborhood_SawyerW
+Neighborhood_Somerst
+Neighborhood_StoneBr
+Neighborhood_Timber
+Neighborhood_Veenker
+Bldg Type_2fmCon
+Bldg Type_Duplex
+Bldg Type_Twnhs
+Bldg Type_TwnhsE
+House Style_1.5Unf
+House Style_1Story
+House Style_2.5Fin
+House Style_2.5Unf
+House Style_2Story
+House Style_SFoyer
+House Style_SLvl
+Sale Condition_AdjLand
+Sale Condition_Alloca
+Sale Condition_Family
+Sale Condition_Normal
+Sale Condition_Partial

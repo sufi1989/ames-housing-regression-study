@@ -1,0 +1,7 @@
+check,status
+data path and loading rule,documented
+features and identifiers,documented
+preprocessing and hyperparameters,locked and documented
+random seed and split,documented
+final test opened once,yes
+limitations and provenance,documented

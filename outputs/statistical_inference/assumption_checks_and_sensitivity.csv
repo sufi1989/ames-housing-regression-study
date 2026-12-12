@@ -1,0 +1,5 @@
+assumption,status,evidence
+observational independence,uncertain,"Potential neighborhood, spatial, administrative, and temporal grouping remains for later sensitivity analysis."
+normality for group means,limited,SalePrice is not assumed normal; Welch and non-parametric comparisons are both reported.
+equal variances,not assumed,Welch t-tests are used for two-group comparisons.
+large expected counts for chi-square,flagged where violated,Minimum expected counts are retained in categorical-pair output.

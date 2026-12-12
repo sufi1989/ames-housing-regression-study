@@ -1,0 +1,5 @@
+question,null,alternative,method,practical_effect
+Is mean SalePrice different for Central Air groups?,Mean price is equal across Y/N groups,Means differ,Welch t-test and Mann-Whitney,Cohen d and rank-biserial effect
+Do neighborhood groups differ in SalePrice?,All neighborhood distributions are equivalent,At least one differs,Kruskal-Wallis with adjusted post-hoc tests,Epsilon-squared
+Do overall quality groups differ in SalePrice?,All quality-rating distributions are equivalent,At least one differs,Kruskal-Wallis with adjusted post-hoc tests,Epsilon-squared
+Is there evidence of a quality-by-neighborhood interaction?,No interaction in the additive linear representation,An interaction exists,Least-squares additive versus interaction comparison,Partial variance reduction

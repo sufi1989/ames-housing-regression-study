@@ -1,0 +1,2 @@
+model,features,numeric_preprocessing,categorical_preprocessing,n_estimators,max_features,min_samples_leaf,random_state,final_test_usage,identifiers_excluded
+RandomForestRegressor,"Gr Liv Area, Year Built, Year Remod/Add, Total Bsmt SF, 1st Flr SF, Garage Cars, Garage Area, Lot Area, Full Bath, TotRms AbvGrd, Overall Qual, Overall Cond, Neighborhood, Bldg Type, House Style, Sale Condition, Kitchen Qual",median imputation,most-frequent imputation plus one-hot encoding,300,0.7,2,42,one evaluation after lock,"Order, PID"

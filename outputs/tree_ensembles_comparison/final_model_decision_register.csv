@@ -1,0 +1,7 @@
+candidate,decision,reason
+shallow_tree,retain for teaching baseline,interpretable recursive splitting and terminal-node behavior
+pruned_tree,retain for comparison,cross-validated depth and leaf tuning
+bagging,retain for comparison,variance-reduction ensemble
+random_forest,retain for comparison,feature subsampling and nonlinear prediction
+gradient_boosting,retain for comparison,controlled sequential boosting
+XGBoost/LightGBM,optional extension,not required for this curriculum phase

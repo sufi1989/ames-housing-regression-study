@@ -1,0 +1,2 @@
+model,validation_rmse,validation_mae,validation_r2,depth,min_samples_leaf
+shallow_tree,52200.35543578336,35384.433488619565,0.6601358506236454,3,10

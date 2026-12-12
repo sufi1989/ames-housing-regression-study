@@ -1,0 +1,2 @@
+variable,group_a,group_b,n_a,n_b,mean_a,mean_b,mean_difference_a_minus_b,difference_ci_low,difference_ci_high,welch_t,welch_p,mann_whitney_u,mann_whitney_p,cohens_d,rank_biserial_effect
+Central Air,N,Y,196,2734,101890.47959183673,186452.78785662033,-84562.3082647836,-90888.94754154039,-78432.43944760237,-27.43321766127874,8.784936462319488e-88,63164.0,1.2086496396714786e-71,-1.0974336553933186,-0.7642536165892838

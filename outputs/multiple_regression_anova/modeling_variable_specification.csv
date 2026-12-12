@@ -1,0 +1,12 @@
+variable,representation,missing_handling
+Gr Liv Area,numeric,pipeline imputation
+Year Built,numeric,pipeline imputation
+Total Bsmt SF,numeric,pipeline imputation
+Garage Cars,numeric,pipeline imputation
+Garage Area,numeric,pipeline imputation
+Overall Qual,categorical with reference level,pipeline imputation
+Overall Cond,categorical with reference level,pipeline imputation
+Neighborhood,categorical with reference level,pipeline imputation
+Bldg Type,categorical with reference level,pipeline imputation
+House Style,categorical with reference level,pipeline imputation
+Sale Condition,categorical with reference level,pipeline imputation

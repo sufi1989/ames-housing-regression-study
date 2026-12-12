@@ -1,0 +1,4 @@
+model,best_cv_rmse,best_params,candidate_count
+ridge,29563.97516819947,{'model__alpha': np.float64(7.196856730011521)},8
+lasso,29756.65108153015,{'model__alpha': np.float64(10.0)},8
+elastic_net,29551.45930909934,"{'model__alpha': np.float64(0.01), 'model__l1_ratio': 0.8}",18

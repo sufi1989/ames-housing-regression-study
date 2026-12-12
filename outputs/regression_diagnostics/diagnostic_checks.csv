@@ -1,0 +1,4 @@
+check,statistic,p_value,interpretation
+residual normality Shapiro-Wilk,0.7921065781226138,1.12967764926435e-47,formal normality evidence is sensitive to sample size
+residual normality DAgostino,1459.1275074148318,0.0,normality matters mainly for classical inference
+Breusch-Pagan-style variance regression,779.629357123676,4.87816404195134e-123,variance-pattern check; visual evidence remains necessary

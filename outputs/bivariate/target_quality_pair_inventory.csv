@@ -1,0 +1,7 @@
+variable,target,complete_pairs,excluded_pairs
+Gr Liv Area,SalePrice,2930,0
+Sale Condition,SalePrice,2930,0
+Sale Type,SalePrice,2930,0
+Yr Sold,SalePrice,2930,0
+Order,SalePrice,2930,0
+PID,SalePrice,2930,0

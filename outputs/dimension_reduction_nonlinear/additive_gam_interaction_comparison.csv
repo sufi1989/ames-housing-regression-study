@@ -1,0 +1,3 @@
+model,effective_basis_terms,validation_rmse
+additive_smooth,21,39676.48894805617
+area_quality_interaction,3,43830.419967726106

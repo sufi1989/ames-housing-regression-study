@@ -1,0 +1,241 @@
+model,feature,coefficient,nonzero
+ridge,numeric__Gr Liv Area,32848.860252182356,True
+ridge,numeric__Year Built,14363.497931810849,True
+ridge,numeric__Year Remod/Add,2401.4959047134544,True
+ridge,numeric__Total Bsmt SF,8149.263893505567,True
+ridge,numeric__1st Flr SF,-4723.184725407891,True
+ridge,numeric__Garage Cars,8004.518683190305,True
+ridge,numeric__Garage Area,-648.6304815277299,True
+ridge,numeric__Lot Area,4344.252888976973,True
+ridge,numeric__Full Bath,1362.307119465298,True
+ridge,numeric__TotRms AbvGrd,-4319.709628838477,True
+ridge,categorical__Overall Qual_1,-16179.310913279583,True
+ridge,categorical__Overall Qual_2,-17892.56188663995,True
+ridge,categorical__Overall Qual_3,-20178.627090535047,True
+ridge,categorical__Overall Qual_4,-25343.21810665724,True
+ridge,categorical__Overall Qual_5,-22335.467286167797,True
+ridge,categorical__Overall Qual_6,-16651.533739616443,True
+ridge,categorical__Overall Qual_7,-8688.062646896613,True
+ridge,categorical__Overall Qual_8,13068.252940806799,True
+ridge,categorical__Overall Qual_9,52449.07014782369,True
+ridge,categorical__Overall Qual_10,61751.45858114437,True
+ridge,categorical__Overall Cond_1,-12341.837084218234,True
+ridge,categorical__Overall Cond_2,-16160.857957060125,True
+ridge,categorical__Overall Cond_3,-21501.387824492005,True
+ridge,categorical__Overall Cond_4,-7285.625963025014,True
+ridge,categorical__Overall Cond_5,763.7233662288547,True
+ridge,categorical__Overall Cond_6,7511.859686613833,True
+ridge,categorical__Overall Cond_7,13847.133520148842,True
+ridge,categorical__Overall Cond_8,15470.926081325993,True
+ridge,categorical__Overall Cond_9,19696.066174431562,True
+ridge,categorical__Neighborhood_Blmngtn,-3680.573756578988,True
+ridge,categorical__Neighborhood_Blueste,-4646.482334347016,True
+ridge,categorical__Neighborhood_BrDale,-306.51450273868505,True
+ridge,categorical__Neighborhood_BrkSide,-4705.63012803683,True
+ridge,categorical__Neighborhood_ClearCr,6369.118426118371,True
+ridge,categorical__Neighborhood_CollgCr,-8721.443356232397,True
+ridge,categorical__Neighborhood_Crawfor,18094.23550436271,True
+ridge,categorical__Neighborhood_Edwards,-14232.468856037129,True
+ridge,categorical__Neighborhood_Gilbert,-13816.651444053014,True
+ridge,categorical__Neighborhood_Greens,6795.906213851887,True
+ridge,categorical__Neighborhood_GrnHill,24792.86324299608,True
+ridge,categorical__Neighborhood_IDOTRR,-13157.09405299411,True
+ridge,categorical__Neighborhood_Landmrk,-510.8029004840265,True
+ridge,categorical__Neighborhood_MeadowV,-6318.456855985961,True
+ridge,categorical__Neighborhood_Mitchel,-11943.742310004736,True
+ridge,categorical__Neighborhood_NAmes,-9396.844023501351,True
+ridge,categorical__Neighborhood_NPkVill,551.7183140005327,True
+ridge,categorical__Neighborhood_NWAmes,-13625.063359888987,True
+ridge,categorical__Neighborhood_NoRidge,30458.654140633884,True
+ridge,categorical__Neighborhood_NridgHt,20012.314550357718,True
+ridge,categorical__Neighborhood_OldTown,-16846.774779980602,True
+ridge,categorical__Neighborhood_SWISU,-6436.592476541287,True
+ridge,categorical__Neighborhood_Sawyer,-9448.553149937516,True
+ridge,categorical__Neighborhood_SawyerW,-10885.391340128986,True
+ridge,categorical__Neighborhood_Somerst,1432.8770423059716,True
+ridge,categorical__Neighborhood_StoneBr,36032.90181339291,True
+ridge,categorical__Neighborhood_Timber,-1178.6144333564835,True
+ridge,categorical__Neighborhood_Veenker,5317.104812823322,True
+ridge,categorical__Bldg Type_1Fam,15957.901427683159,True
+ridge,categorical__Bldg Type_2fmCon,7672.971017281402,True
+ridge,categorical__Bldg Type_Duplex,-6898.5366589993055,True
+ridge,categorical__Bldg Type_Twnhs,-12660.940271063304,True
+ridge,categorical__Bldg Type_TwnhsE,-4071.3955148970126,True
+ridge,categorical__House Style_1.5Fin,-6486.921309854455,True
+ridge,categorical__House Style_1.5Unf,1033.7885187841093,True
+ridge,categorical__House Style_1Story,4238.09557755082,True
+ridge,categorical__House Style_2.5Fin,-5588.8156496717775,True
+ridge,categorical__House Style_2.5Unf,-928.4145498438876,True
+ridge,categorical__House Style_2Story,-7701.547924497453,True
+ridge,categorical__House Style_SFoyer,12768.164759568379,True
+ridge,categorical__House Style_SLvl,2665.6505779918025,True
+ridge,categorical__Sale Condition_Abnorml,-12611.646551773065,True
+ridge,categorical__Sale Condition_AdjLand,7694.593472193613,True
+ridge,categorical__Sale Condition_Alloca,7656.6156766546255,True
+ridge,categorical__Sale Condition_Family,-7951.065811893577,True
+ridge,categorical__Sale Condition_Normal,-732.7657879910522,True
+ridge,categorical__Sale Condition_Partial,5944.269002794514,True
+ridge,categorical__Kitchen Qual_Ex,26137.52464426574,True
+ridge,categorical__Kitchen Qual_Fa,-11912.893352267643,True
+ridge,categorical__Kitchen Qual_Gd,-4388.707449801073,True
+ridge,categorical__Kitchen Qual_TA,-9835.923842340399,True
+lasso,numeric__Gr Liv Area,32747.006085378267,True
+lasso,numeric__Year Built,13314.312772375308,True
+lasso,numeric__Year Remod/Add,1824.7168719084066,True
+lasso,numeric__Total Bsmt SF,7509.341542116678,True
+lasso,numeric__1st Flr SF,-6257.82876009831,True
+lasso,numeric__Garage Cars,8058.808680786553,True
+lasso,numeric__Garage Area,-1235.6060890910007,True
+lasso,numeric__Lot Area,4356.79565426795,True
+lasso,numeric__Full Bath,1648.8350779559228,True
+lasso,numeric__TotRms AbvGrd,-4329.32302787892,True
+lasso,categorical__Overall Qual_1,-25324.983400275774,True
+lasso,categorical__Overall Qual_2,-13416.704855681783,True
+lasso,categorical__Overall Qual_3,-9832.077034810292,True
+lasso,categorical__Overall Qual_4,-11961.226572305992,True
+lasso,categorical__Overall Qual_5,-7245.779655426872,True
+lasso,categorical__Overall Qual_6,5.953453689865482,True
+lasso,categorical__Overall Qual_7,9173.34975779129,True
+lasso,categorical__Overall Qual_8,33647.662517847464,True
+lasso,categorical__Overall Qual_9,83446.41776562769,True
+lasso,categorical__Overall Qual_10,110724.58875936609,True
+lasso,categorical__Overall Cond_1,-17891.092445404596,True
+lasso,categorical__Overall Cond_2,-26133.72961974175,True
+lasso,categorical__Overall Cond_3,-23978.63698898657,True
+lasso,categorical__Overall Cond_4,-6832.466971810124,True
+lasso,categorical__Overall Cond_5,-0.0,False
+lasso,categorical__Overall Cond_6,7098.769035415216,True
+lasso,categorical__Overall Cond_7,13764.004396497741,True
+lasso,categorical__Overall Cond_8,15878.390155847124,True
+lasso,categorical__Overall Cond_9,21410.881973356492,True
+lasso,categorical__Neighborhood_Blmngtn,3745.7942570868768,True
+lasso,categorical__Neighborhood_Blueste,-0.0,False
+lasso,categorical__Neighborhood_BrDale,5346.851029332184,True
+lasso,categorical__Neighborhood_BrkSide,-134.45873368984562,True
+lasso,categorical__Neighborhood_ClearCr,14617.867425859096,True
+lasso,categorical__Neighborhood_CollgCr,-1361.7119245831689,True
+lasso,categorical__Neighborhood_Crawfor,24878.081891423946,True
+lasso,categorical__Neighborhood_Edwards,-8768.266132770228,True
+lasso,categorical__Neighborhood_Gilbert,-7370.306411528627,True
+lasso,categorical__Neighborhood_Greens,14826.99255973648,True
+lasso,categorical__Neighborhood_GrnHill,112241.68029802565,True
+lasso,categorical__Neighborhood_IDOTRR,-9494.579452082076,True
+lasso,categorical__Neighborhood_Landmrk,0.0,False
+lasso,categorical__Neighborhood_MeadowV,-0.0,False
+lasso,categorical__Neighborhood_Mitchel,-5415.080594253985,True
+lasso,categorical__Neighborhood_NAmes,-3658.6732915373286,True
+lasso,categorical__Neighborhood_NPkVill,5877.7733393883545,True
+lasso,categorical__Neighborhood_NWAmes,-7571.067697834157,True
+lasso,categorical__Neighborhood_NoRidge,40546.61852226544,True
+lasso,categorical__Neighborhood_NridgHt,27235.560791497912,True
+lasso,categorical__Neighborhood_OldTown,-12674.839409100663,True
+lasso,categorical__Neighborhood_SWISU,-2722.3866210322967,True
+lasso,categorical__Neighborhood_Sawyer,-4019.6942148598187,True
+lasso,categorical__Neighborhood_SawyerW,-4006.420843678924,True
+lasso,categorical__Neighborhood_Somerst,8643.429033791308,True
+lasso,categorical__Neighborhood_StoneBr,46975.73915669704,True
+lasso,categorical__Neighborhood_Timber,5506.195972190662,True
+lasso,categorical__Neighborhood_Veenker,13185.576547798528,True
+lasso,categorical__Bldg Type_1Fam,22257.10772271512,True
+lasso,categorical__Bldg Type_2fmCon,15331.348298275076,True
+lasso,categorical__Bldg Type_Duplex,-0.0,False
+lasso,categorical__Bldg Type_Twnhs,-8163.425945899263,True
+lasso,categorical__Bldg Type_TwnhsE,-0.0,False
+lasso,categorical__House Style_1.5Fin,-4705.854912058903,True
+lasso,categorical__House Style_1.5Unf,1210.2322105552053,True
+lasso,categorical__House Style_1Story,7822.84902327811,True
+lasso,categorical__House Style_2.5Fin,-8247.833716155606,True
+lasso,categorical__House Style_2.5Unf,-1453.4327938827312,True
+lasso,categorical__House Style_2Story,-6715.467360498474,True
+lasso,categorical__House Style_SFoyer,16977.054227514247,True
+lasso,categorical__House Style_SLvl,5202.26649386471,True
+lasso,categorical__Sale Condition_Abnorml,-14437.293599115272,True
+lasso,categorical__Sale Condition_AdjLand,8828.475050089919,True
+lasso,categorical__Sale Condition_Alloca,6992.609673226409,True
+lasso,categorical__Sale Condition_Family,-11134.720293222657,True
+lasso,categorical__Sale Condition_Normal,-3110.6904191325884,True
+lasso,categorical__Sale Condition_Partial,3679.129946714518,True
+lasso,categorical__Kitchen Qual_Ex,28751.410739135983,True
+lasso,categorical__Kitchen Qual_Fa,-2275.3825585936893,True
+lasso,categorical__Kitchen Qual_Gd,4080.295212438586,True
+lasso,categorical__Kitchen Qual_TA,-705.7582644875702,True
+elastic_net,numeric__Gr Liv Area,33066.00808823013,True
+elastic_net,numeric__Year Built,14006.277257972308,True
+elastic_net,numeric__Year Remod/Add,2202.5966067005256,True
+elastic_net,numeric__Total Bsmt SF,7956.991211284645,True
+elastic_net,numeric__1st Flr SF,-5335.7775136314,True
+elastic_net,numeric__Garage Cars,7986.493034342153,True
+elastic_net,numeric__Garage Area,-853.1103380536085,True
+elastic_net,numeric__Lot Area,4326.279793688348,True
+elastic_net,numeric__Full Bath,1433.795639987923,True
+elastic_net,numeric__TotRms AbvGrd,-4353.81671875329,True
+elastic_net,categorical__Overall Qual_1,-20846.22245418317,True
+elastic_net,categorical__Overall Qual_2,-21028.240767543302,True
+elastic_net,categorical__Overall Qual_3,-22248.379778889077,True
+elastic_net,categorical__Overall Qual_4,-26631.859747866492,True
+elastic_net,categorical__Overall Qual_5,-23175.975791767647,True
+elastic_net,categorical__Overall Qual_6,-16982.52104356707,True
+elastic_net,categorical__Overall Qual_7,-8661.255615435393,True
+elastic_net,categorical__Overall Qual_8,13617.989058901456,True
+elastic_net,categorical__Overall Qual_9,55982.33303497651,True
+elastic_net,categorical__Overall Qual_10,69990.127719885,True
+elastic_net,categorical__Overall Cond_1,-14203.360350368932,True
+elastic_net,categorical__Overall Cond_2,-18627.45480344801,True
+elastic_net,categorical__Overall Cond_3,-22160.30853659702,True
+elastic_net,categorical__Overall Cond_4,-6575.217365398122,True
+elastic_net,categorical__Overall Cond_5,1270.793294453046,True
+elastic_net,categorical__Overall Cond_6,8138.499763065933,True
+elastic_net,categorical__Overall Cond_7,14590.07151117574,True
+elastic_net,categorical__Overall Cond_8,16383.822008715362,True
+elastic_net,categorical__Overall Cond_9,21179.153919398894,True
+elastic_net,categorical__Neighborhood_Blmngtn,-3542.6616005116325,True
+elastic_net,categorical__Neighborhood_Blueste,-5643.906253607017,True
+elastic_net,categorical__Neighborhood_BrDale,-291.6976476195587,True
+elastic_net,categorical__Neighborhood_BrkSide,-6060.2364623285475,True
+elastic_net,categorical__Neighborhood_ClearCr,6557.639969416252,True
+elastic_net,categorical__Neighborhood_CollgCr,-8963.445583268223,True
+elastic_net,categorical__Neighborhood_Crawfor,17694.489221670865,True
+elastic_net,categorical__Neighborhood_Edwards,-15200.640115975884,True
+elastic_net,categorical__Neighborhood_Gilbert,-14395.39814842088,True
+elastic_net,categorical__Neighborhood_Greens,7767.810027083602,True
+elastic_net,categorical__Neighborhood_GrnHill,34641.34213973555,True
+elastic_net,categorical__Neighborhood_IDOTRR,-14876.462808943528,True
+elastic_net,categorical__Neighborhood_Landmrk,-675.3997308889271,True
+elastic_net,categorical__Neighborhood_MeadowV,-6791.676134211349,True
+elastic_net,categorical__Neighborhood_Mitchel,-12602.29077241784,True
+elastic_net,categorical__Neighborhood_NAmes,-10279.15144077456,True
+elastic_net,categorical__Neighborhood_NPkVill,489.1396196582515,True
+elastic_net,categorical__Neighborhood_NWAmes,-14430.968621539456,True
+elastic_net,categorical__Neighborhood_NoRidge,31485.89765506909,True
+elastic_net,categorical__Neighborhood_NridgHt,20166.51958844785,True
+elastic_net,categorical__Neighborhood_OldTown,-18263.50504423451,True
+elastic_net,categorical__Neighborhood_SWISU,-8077.448373914285,True
+elastic_net,categorical__Neighborhood_Sawyer,-10423.848288700587,True
+elastic_net,categorical__Neighborhood_SawyerW,-11384.564984533885,True
+elastic_net,categorical__Neighborhood_Somerst,1425.9182380437537,True
+elastic_net,categorical__Neighborhood_StoneBr,37480.97973466849,True
+elastic_net,categorical__Neighborhood_Timber,-1400.0598868399466,True
+elastic_net,categorical__Neighborhood_Veenker,5625.625361568505,True
+elastic_net,categorical__Bldg Type_1Fam,16189.198667815823,True
+elastic_net,categorical__Bldg Type_2fmCon,8561.155009362508,True
+elastic_net,categorical__Bldg Type_Duplex,-6551.139354011293,True
+elastic_net,categorical__Bldg Type_Twnhs,-13542.778142587671,True
+elastic_net,categorical__Bldg Type_TwnhsE,-4652.436447127304,True
+elastic_net,categorical__House Style_1.5Fin,-6416.002494214228,True
+elastic_net,categorical__House Style_1.5Unf,1305.9074614769224,True
+elastic_net,categorical__House Style_1Story,5093.8509268448715,True
+elastic_net,categorical__House Style_2.5Fin,-7166.5148600505545,True
+elastic_net,categorical__House Style_2.5Unf,-1836.5571544363977,True
+elastic_net,categorical__House Style_2Story,-8037.666424526131,True
+elastic_net,categorical__House Style_SFoyer,13928.304805395019,True
+elastic_net,categorical__House Style_SLvl,3128.677841195447,True
+elastic_net,categorical__Sale Condition_Abnorml,-12925.924978770614,True
+elastic_net,categorical__Sale Condition_AdjLand,8937.80822988101,True
+elastic_net,categorical__Sale Condition_Alloca,8297.31331210186,True
+elastic_net,categorical__Sale Condition_Family,-8749.845467343554,True
+elastic_net,categorical__Sale Condition_Normal,-1140.9892186281797,True
+elastic_net,categorical__Sale Condition_Partial,5581.638076704458,True
+elastic_net,categorical__Kitchen Qual_Ex,24997.743987985257,True
+elastic_net,categorical__Kitchen Qual_Fa,-11654.17269390229,True
+elastic_net,categorical__Kitchen Qual_Gd,-4027.0150564891296,True
+elastic_net,categorical__Kitchen Qual_TA,-9308.33091582879,True

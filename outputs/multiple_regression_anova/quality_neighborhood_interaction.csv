@@ -1,0 +1,2 @@
+sample_size,neighborhood_levels,additive_rss,interaction_rss,additive_rank,interaction_rank,extra_terms,f_statistic,p_value
+1807,8,3143161415586.7773,2980368391566.987,10,22,12,8.124989646065897,4.8362924483969864e-15

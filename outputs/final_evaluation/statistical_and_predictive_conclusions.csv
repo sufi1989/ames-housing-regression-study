@@ -1,0 +1,4 @@
+track,statement,evidence
+predictive,The locked Random Forest procedure has the reported development cross-validation and one-time final-test performance.,final_test_metrics.csv and development_cross_validation_metrics.csv
+statistical,This final predictive evaluation does not establish causal effects of housing attributes.,observational design and prior inference limitations
+generalization,"Generalization is limited to the documented Ames, Iowa data context and the final-test sampling design.",locked model record and project provenance

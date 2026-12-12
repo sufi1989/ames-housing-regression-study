@@ -1,0 +1,2 @@
+factor,groups,sample_size,anova_f,anova_p,eta_squared,regression_rank,regression_rss
+Overall Qual,9,2930,855.8080974844671,0.0,0.6985203459000856,10,5565648562648.343

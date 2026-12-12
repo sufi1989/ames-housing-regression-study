@@ -1,0 +1,161 @@
+# Operational stage registry. Detailed findings belong in project_context/analysis_context.md.
+
+version = 1
+workflow_document = "workflow/standard_phase_workflow.md"
+context_document = "project_context/analysis_context.md"
+
+[[stages]]
+id = "phase_0_experimental_design"
+order = 0
+name = "Problem and Experimental Design"
+plan = ""
+notebook = "notebooks/00_problem_and_experimental_design.ipynb"
+status = "complete"
+execution_required = false
+execution_validated = true
+documentation_validated = true
+completion_basis = "Design document reviewed and project context established"
+
+[[stages]]
+id = "phase_0_load_data"
+order = 1
+name = "Load Data"
+plan = ""
+notebook = "notebooks/01_load_data.ipynb"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+completion_basis = "Executed notebook and documented loading checks"
+
+[[stages]]
+id = "phase_1_univariate"
+order = 2
+name = "Univariate Analysis"
+plan = "plan/01_univariate.md"
+notebook = "notebooks/02_Univariate_EDA.ipynb"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+completion_basis = "Notebook completion checks passed and results are documented"
+
+[[stages]]
+id = "phase_1_bivariate"
+order = 3
+name = "Bivariate Analysis"
+plan = "plan/01_bivariate.md"
+notebook = "notebooks/03_Bivariate_EDA.ipynb"
+artifact_dir = "outputs/bivariate"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_2_inference"
+order = 4
+name = "Statistical Inference"
+plan = "plan/02_statistical_inference.md"
+notebook = "notebooks/04_Statistical_Inference.ipynb"
+artifact_dir = "outputs/statistical_inference"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_3_simple_regression"
+order = 5
+name = "Simple Linear Regression"
+plan = "plan/03_simple_linear_regression.md"
+notebook = "notebooks/05_Simple_Linear_Regression.ipynb"
+artifact_dir = "outputs/simple_regression"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_4_multiple_regression_anova"
+order = 6
+name = "Multiple Regression and ANOVA"
+plan = "plan/04_multiple_regression_anova.md"
+notebook = "notebooks/06_Multiple_Regression_ANOVA.ipynb"
+artifact_dir = "outputs/multiple_regression_anova"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_5_regression_diagnostics"
+order = 7
+name = "Regression Diagnostics"
+plan = "plan/05_regression_diagnostics.md"
+notebook = "notebooks/07_Regression_Diagnostics.ipynb"
+artifact_dir = "outputs/regression_diagnostics"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_6_multicollinearity_transformations_interactions"
+order = 8
+name = "Multicollinearity, Transformations, and Interactions"
+plan = "plan/06_multicollinearity_transformations_interactions.md"
+notebook = "notebooks/08_Multicollinearity_Transformations_Interactions.ipynb"
+artifact_dir = "outputs/transformations_interactions"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_7_model_assessment_selection_regularization"
+order = 9
+name = "Model Assessment, Selection, and Regularization"
+plan = "plan/07_model_assessment_selection_regularization.md"
+notebook = "notebooks/09_Model_Assessment_Selection_Regularization.ipynb"
+artifact_dir = "outputs/model_assessment_regularization"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_8_dimension_reduction_nonlinear_models"
+order = 10
+name = "Dimension Reduction and Nonlinear Regression"
+plan = "plan/08_dimension_reduction_nonlinear_models.md"
+notebook = "notebooks/10_Dimension_Reduction_Nonlinear_Models.ipynb"
+artifact_dir = "outputs/dimension_reduction_nonlinear"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_9_tree_ensembles_model_comparison"
+order = 11
+name = "Tree, Ensemble, and Advanced Model Comparison"
+plan = "plan/09_tree_ensembles_model_comparison.md"
+notebook = "notebooks/11_Tree_Ensembles_Model_Comparison.ipynb"
+artifact_dir = "outputs/tree_ensembles_comparison"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true
+
+[[stages]]
+id = "phase_10_final_evaluation_reporting"
+order = 12
+name = "Final Evaluation and Reporting"
+plan = "plan/10_final_evaluation_reporting.md"
+notebook = "notebooks/12_Final_Evaluation_Reporting.ipynb"
+artifact_dir = "outputs/final_evaluation"
+status = "complete"
+execution_required = true
+execution_validated = true
+documentation_validated = true

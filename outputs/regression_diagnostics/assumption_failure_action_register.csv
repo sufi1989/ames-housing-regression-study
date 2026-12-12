@@ -1,0 +1,6 @@
+diagnostic,possible_actions,automatic_action
+nonlinearity,verify data; add terms; transform predictors; compare splines or GAM,none
+heteroskedasticity,robust inference; transform response; compare weighted or nonlinear models,none
+non-normal residuals,review target transformation; use robust or bootstrap inference,none
+high leverage or influence,verify record; retain with explanation; sensitivity analysis; robust method,none
+dependence concern,grouped or temporal resampling; domain review,none

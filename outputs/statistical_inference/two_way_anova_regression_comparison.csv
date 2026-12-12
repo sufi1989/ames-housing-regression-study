@@ -1,0 +1,3 @@
+model,sample_size,rank,rss,extra_terms,f_statistic,p_value
+additive,2063,12,3518347096423.0254,0,,
+quality_by_neighborhood_interaction,2063,28,3338771625154.507,16,6.840765951132629,1.6809778545982353e-15

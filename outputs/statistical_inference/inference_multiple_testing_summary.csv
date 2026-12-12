@@ -1,0 +1,4 @@
+family,tests,control
+numeric target comparisons,33,Benjamini-Hochberg applied in bivariate stage
+categorical target omnibus comparisons,46,Benjamini-Hochberg applied to omnibus p-values
+one-way post-hoc comparisons,361,Benjamini-Hochberg within each factor
